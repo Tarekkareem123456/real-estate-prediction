@@ -1,0 +1,5 @@
+.ipynb_checkpoints/
+Steps.txt
+New Text Document.txt
+__pycache__/
+*.pyc
